@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Nuon Visal — Software Developer, UI Designer, Video Editor" />
+  <img align="right" src="./profile.png" width="200" alt="Photo of Nuon Visal" />
 </p>
 
 <!-- ===================== HEADER ===================== -->
