@@ -18,9 +18,8 @@
 <!-- ===================== ABOUT ===================== -->
 ## 👨🏻‍💻 About Me
 
-<a href="https://youtu.be/KCVN-SuBBWM">
-  <img align="right" src="https://img.youtube.com/vi/KCVN-SuBBWM/hqdefault.jpg" width="240" alt="coding" />
-</a>
+<img align="right" src="./https://i.pinimg.com/736x/0c/de/8d/0cde8d20b7168baac3d069217996258a.jpg" width="240" alt="coding" />
+
 I'm a **Software Development graduate from Norton University** and a member of the **SLP EdTech Team at ITC**, where I build education technology products.
 
 - 💻 Building web and mobile apps with **React** and **React Native**
