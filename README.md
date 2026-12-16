@@ -10,8 +10,7 @@
     <img src="https://img.shields.io/badge/Portfolio-nuonvisal.xyz-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://calendly.com/visothipong7772/30min">
-    <img src="https://i.pinimg.com/1200x/c5/03/51/c503515173d7dcc5dfe37e0807d93942.jpg" alt="Book a call" />
-  </a>
+    <img src="https://i.pinimg.com/1200x/c5/03/51/c503515173d7dcc5dfe37e0807d93942.jpg" width="200" alt="Book a call" />
 </p>
 
 ---
