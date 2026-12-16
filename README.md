@@ -18,7 +18,7 @@
 <!-- ===================== ABOUT ===================== -->
 ## 👨🏻‍💻 About Me
 
-<img align="right" src="[https://i.pinimg.com/originals/69/d2/8c/69d28cb69a870c8ebee0149f7d9fd7a5.gif](https://v1.pinimg.com/videos/mc/720p/3b/73/97/3b7397c323de85db496ae424d9f711e2.mp4)" width="240" alt="Messi win world cup" />
+<img align="right" src="./messi.gif" width="240" alt="Messi wins the World Cup" />
 
 I'm a **Software Development graduate from Norton University** and a member of the **SLP EdTech Team at ITC**, where I build education technology products.
 
