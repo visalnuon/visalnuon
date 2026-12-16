@@ -18,7 +18,7 @@
 <!-- ===================== ABOUT ===================== -->
 ## 👨🏻‍💻 About Me
 
-<img align="right" src="./https://motionbgs.com/media/6967/dark-coding.960x540.mp4" width="240" alt="Messi wins the World Cup" />
+<img align="right" src=".[/https://motionbgs.com/media/6967/dark-coding.960x540.mp4](https://youtu.be/KCVN-SuBBWM)" width="240" alt="coding" />
 
 I'm a **Software Development graduate from Norton University** and a member of the **SLP EdTech Team at ITC**, where I build education technology products.
 
