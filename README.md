@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img align="right" src="./profile.png" width="200" alt="Photo of Nuon Visal" />
+  <img align="right" src="./[profile.png](https://i.pinimg.com/1200x/c5/03/51/c503515173d7dcc5dfe37e0807d93942.jpg)" width="200" alt="Photo of Nuon Visal" />
 </p>
 
 <!-- ===================== HEADER ===================== -->
