@@ -18,7 +18,8 @@
 <!-- ===================== ABOUT ===================== -->
 ## 👨🏻‍💻 About Me
 
-<img align="right" src="./https://i.pinimg.com/736x/0c/de/8d/0cde8d20b7168baac3d069217996258a.jpg" width="240" alt="coding" />
+<img align="right" src="https://i.pinimg.com/736x/0c/de/8d/0cde8d20b7168baac3d069217996258a.jpg" width="240" alt="Phnom Penh
+  " />
 
 I'm a **Software Development graduate from Norton University** and a member of the **SLP EdTech Team at ITC**, where I build education technology products.
 
